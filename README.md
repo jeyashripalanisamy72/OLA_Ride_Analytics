@@ -1,317 +1,291 @@
-# Indian Banking Sector – Digital Payment & Financial Performance Analysis
+# OLA Ride Analytics -- Booking, Revenue & Customer Experience Analysis
 
-<p align="center">
-  <strong>Banking Analytics & Digital Payment Intelligence</strong><br>
-  A data analytics project using MySQL and Microsoft Power BI
-</p>
+A Power BI data analytics project exploring Ola ride-booking activity,
+vehicle-type performance, booking value, payment methods, cancellations,
+and customer/driver ratings.
 
----
+------------------------------------------------------------------------
 
 ## Project Overview
 
-**Indian Banking Sector – Digital Payment & Financial Performance Analysis** explores banking performance, digital payment infrastructure, and card transaction patterns across Indian banks.
+**OLA Ride Analytics** uses ride-booking data to build an interactive
+business intelligence report in Microsoft Power BI. The report is
+designed to help explore operational and customer-experience indicators
+across five dashboard pages:
 
-The project uses monthly banking and payment-system datasets published by the **Reserve Bank of India (RBI)**, covering **January to October 2026**. The monthly datasets are consolidated and analysed to identify transaction trends, compare banks and bank groups, and understand the distribution of digital payment infrastructure.
+1.  **Overall** -- booking activity and booking-status overview.
+2.  **Vehicle Type** -- comparisons across vehicle categories.
+3.  **Revenue** -- booking value, payment methods, and ride-distance
+    analysis.
+4.  **Cancellation** -- customer- and driver-related cancellation
+    information.
+5.  **Rating** -- customer and driver rating indicators.
 
-MySQL is used for database development, data storage, and SQL-based analysis. Power Query supports data preparation and consolidation, while Microsoft Power BI is used to develop interactive dashboards and communicate business insights.
-
-## Project Details
-
-| Item | Details |
-|---|---|
-| **Project Name** | Indian Banking Sector – Digital Payment & Financial Performance Analysis |
-| **Industry** | Banking & Financial Services |
-| **Data Source** | Reserve Bank of India (RBI) |
-| **Dataset Period** | January–October 2026 |
-| **Primary Technology** | MySQL |
-| **Database Tool** | MySQL Workbench |
-| **Data Transformation** | Power Query |
-| **Dashboard & Visualization** | Microsoft Power BI Desktop |
-| **Calculation Language** | DAX |
-
-## Author & Training Details
-
-| Field | Details |
-|---|---|
-| **Student Code** | AF05360787 |
-| **Student Name** | Jeya Sree C |
-| **Training Organization** | Anudip Foundation |
-| **Course** | ANP-D8286 Data and Business Analyst with AI |
-| **Project Name** | Indian Banking Sector – Digital Payment & Financial Performance Analysis |
-
-## Business Problem
-
-The Indian banking sector generates large amounts of monthly data about transactions, payment infrastructure, and card usage. Analysing multiple monthly datasets separately can make it difficult to identify overall trends, compare banking institutions, and evaluate changes in digital payment infrastructure.
-
-This project consolidates RBI banking datasets and uses SQL and Power BI to explore questions such as:
-
-- Which banks record higher transaction volumes and values?
-- How do transaction volumes and values change month by month?
-- How is ATM, PoS, micro ATM, and UPI QR infrastructure distributed?
-- How do credit card and debit card transactions compare?
-- Which transaction channels contribute to card transaction activity?
-- How do digital payment indicators differ across bank groups?
+The supplied dataset contains **103,024 records** for **July 2024**. The
+cleaned dataset retains the original records and removes two unnecessary
+columns.
 
 ## Project Objectives
 
-- Develop and manage a structured banking database using MySQL.
-- Import, clean, validate, and combine monthly RBI datasets.
-- Perform SQL-based business analysis.
-- Analyse transaction volume and transaction value.
-- Compare digital payment infrastructure across banks and bank groups.
-- Examine ATM, PoS, micro ATM, Bharat QR, and UPI QR infrastructure.
-- Analyse credit card and debit card distribution and transactions.
-- Create analytical measures using DAX.
-- Develop interactive Power BI dashboards.
-- Present findings through data visualizations and evidence-based recommendations.
-
-## Dataset Information
-
-- **Source:** [Reserve Bank of India (RBI)](https://www.rbi.org.in/)
-- **Coverage:** January 2026 to October 2026
-- **Format:** Monthly Excel / CSV datasets, depending on the downloaded source files
-- **Data type:** Banking transaction and digital payment infrastructure data
-
-### Main Data Areas
-
-| Data Area | Example Fields |
-|---|---|
-| Bank Information | Serial number, bank group, month, bank name |
-| Digital Payment Infrastructure | On-site ATM, off-site ATM, PoS terminals, micro ATMs, Bharat QR codes, UPI QR codes |
-| Card Infrastructure | Credit cards, debit cards |
-| Credit Card Transactions | PoS, online, other, and ATM withdrawal transaction volumes and values |
-| Debit Card Transactions | PoS, online, other, ATM withdrawal, and PoS withdrawal transaction volumes and values |
-
-**Data note:** Transaction-value fields are recorded in **Rs' thousand** where specified by the RBI source. Refer to the source dataset for the unit and definition of each field.
+-   Explore ride-booking activity and booking outcomes.
+-   Compare booking and ride-distance indicators across vehicle types.
+-   Analyse booking value by payment method.
+-   Review customer and driver cancellation patterns.
+-   Examine customer and driver ratings.
+-   Present key indicators in an interactive Power BI report.
+-   Support data-driven investigation of ride operations and customer
+    experience.
 
 ## Tools & Technologies
 
-| Tool / Technology | Purpose |
-|---|---|
-| **MySQL** | Database development, data storage, and SQL analysis |
-| **MySQL Workbench** | Database and query management |
-| **SQL** | Data retrieval, aggregation, comparison, and business analysis |
-| **Power Query** | Data cleaning, transformation, and appending monthly tables |
-| **Microsoft Power BI Desktop** | Data modelling, report development, and visualization |
-| **DAX** | KPI measures and analytical calculations |
+  -----------------------------------------------------------------------
+  Tool / Technology                   Purpose
+  ----------------------------------- -----------------------------------
+  Microsoft Power BI Desktop          Dashboard development and data
+                                      visualization
 
-## Project Workflow
+  Power Query                         Data preparation and transformation
 
-1. **Data Collection** – Obtain the monthly banking datasets from the RBI source.
-2. **Data Understanding and Cleaning** – Inspect columns, data types, missing values, duplicate records, and bank information.
-3. **MySQL Database Development** – Create the project database, import monthly datasets, validate records, and run SQL queries.
-4. **Power Query Transformation** – Connect Power BI to MySQL, clean and standardize data, and append monthly tables into a consolidated dataset.
-5. **SQL Business Analysis** – Use filtering, grouping, aggregation, joins, subqueries, CTEs, and other SQL features to investigate business questions.
-6. **Power BI Development** – Create the data model, develop DAX measures, and build interactive report pages.
-7. **Insights and Recommendations** – Interpret the results and prepare recommendations supported by the analysis.
+  CSV / Excel                         Cleaned dataset formats
 
-## Database Design
+  Git and GitHub                      Version control and project
+                                      documentation
+  -----------------------------------------------------------------------
 
-- **Database:** `indian_banking_analysis`
-- **Consolidated table:** `Bank_Combined`
+## Dataset
 
-The consolidated table stores bank information, monthly reporting details, digital infrastructure indicators, and credit/debit card transaction information.
+### Dataset summary
 
-> **Database design note:** Serial numbers should not be treated as a reliable business identifier unless uniqueness has been validated.
+  Item                     Details
+  ------------------------ --------------------------------------
+  Dataset domain           Ride booking and mobility operations
+  Reporting period         July 1--31, 2024
+  Records                  103,024
+  Columns after cleaning   19
+  Main file                `ola_dataset_cleaned.csv`
+  Excel version            `ola_dataset_cleaned.xlsx`
 
-## Power BI Dashboards
+### Fields included
 
-The report is organized into three interactive dashboard pages.
+  Field                          Description
+  ------------------------------ ----------------------------------------
+  `date`                         Booking date
+  `time`                         Booking time
+  `booking_id`                   Booking identifier
+  `booking_status`               Status of the booking
+  `customer_id`                  Customer identifier
+  `vehicle_type`                 Vehicle category
+  `pickup_location`              Pickup location
+  `drop_location`                Drop-off location
+  `v_tat`                        Vehicle-related turnaround-time field
+  `c_tat`                        Customer-related turnaround-time field
+  `canceled_rides_by_customer`   Customer cancellation information
+  `canceled_rides_by_driver`     Driver cancellation information
+  `incomplete_rides`             Incomplete ride indicator
+  `incomplete_rides_reason`      Reason recorded for an incomplete ride
+  `booking_value`                Booking value
+  `payment_method`               Payment method
+  `ride_distance`                Ride distance
+  `driver_ratings`               Driver rating
+  `customer_rating`              Customer rating
 
-### 1. Banking Performance Analysis
+> **Data note:** The field descriptions follow the names and apparent
+> purpose of the columns. Confirm the source data dictionary before
+> using turnaround-time fields or cancellation indicators for formal
+> operational reporting.
 
-**Purpose:** Analyse the overall transaction and financial performance of Indian banks.
+## Data Cleaning
 
-**KPI cards**
-- Total Banks
-- Total Transaction Volume
-- Total Transaction Value
-- Average Transaction Value
+The raw dataset was reviewed and prepared for analysis.
 
-**Visualizations**
-- Monthly Transaction Volume Trend – Line Chart
-- Bank-wise Transaction Volume – Bar Chart
-- Bank Group-wise Transaction Value – Column Chart
-- Monthly Transaction Value Analysis – Area / Line Chart
+  Cleaning check                     Result
+  ------------------------------- ---------
+  Original records                  103,024
+  Records after cleaning            103,024
+  Original columns                       21
+  Columns after cleaning                 19
+  Exact duplicate rows detected           0
+  Unnecessary columns removed             2
 
-**Slicers**
-- Month
-- Bank Group
+Cleaning actions:
 
-**Example business questions**
-- Which month recorded the highest transaction volume?
-- Which bank contributes the highest transaction value?
+-   Removed the fully empty `Unnamed: 20` column.
+-   Removed `Vehicle Images`, which contained spreadsheet error values
+    (`#NAME?`) rather than usable analytical data.
+-   Standardized column names to lowercase `snake_case` for easier use
+    in analytics and database workflows.
+-   Trimmed surrounding whitespace from text values.
+-   Converted the `date` field to a date value and standardized the
+    `time` field.
+-   Converted relevant numeric fields to numeric data types.
+-   Preserved missing values as blank / null rather than inventing
+    replacement values.
 
-### 2. Digital Payment & Infrastructure Analysis
+**Missing-value handling:** Missing values were not automatically
+filled. Some fields may legitimately be blank for particular booking
+statuses---for example, a rating may not exist for a cancelled or
+incomplete ride. Review missingness in context before calculating
+averages or percentages.
 
-**Purpose:** Evaluate digital payment infrastructure across Indian banks.
+## Dashboard Pages
 
-**KPI cards**
-- Total ATM
-- Total PoS Terminals
-- Total Micro ATMs
-- Total UPI QR Codes
+### 1. Overall
 
-**Visualizations**
-- ATM Infrastructure Split – Donut Chart
-- Monthly UPI QR Infrastructure Trend – Line Chart
-- Top 10 Banks by PoS Terminals – Bar Chart
-- Bank Group-wise Digital Infrastructure – Stacked Column Chart
+Provides a high-level view of booking activity and booking outcomes. The
+page includes booking activity over time, booking-status distribution,
+and date filtering.
 
-**Slicers**
-- Month
-- Bank Group
+### 2. Vehicle Type
 
-**Example business questions**
-- Which bank has the highest ATM infrastructure?
-- Which bank has the highest number of PoS terminals?
-- Which bank group contributes the highest UPI QR infrastructure?
+Supports comparison of vehicle categories using booking-value and
+ride-distance indicators.
 
-### 3. Card Transaction & Channel Analysis
+### 3. Revenue
 
-**Purpose:** Analyse credit and debit card distribution, transaction activity, and payment-channel performance.
+Explores booking value by payment method, ride-distance patterns by
+date, and booking/customer details.
 
-**KPI cards**
-- Total Credit Cards
-- Total Debit Cards
-- Credit Card Transaction Volume
-- Debit Card Transaction Volume
-- Total Card Transaction Value
+### 4. Cancellation
 
-**Visualizations**
-- Credit vs Debit Transaction Trend – Line Chart
-- Bank-wise Card Transaction Value – Clustered Bar Chart
-- Channel-wise Card Transaction Analysis – Stacked Column Chart
+Presents customer- and driver-related cancellation information and a
+cancellation-percentage indicator.
 
-**Slicers**
-- Month
-- Bank Name
+### 5. Rating
 
-**Example business questions**
-- Which bank has the highest number of credit cards?
-- Which card type contributes the highest transaction volume?
-- Which transaction channel contributes the highest card transaction volume?
-- Which bank records the highest card transaction value?
+Provides customer and driver rating indicators, with report context such
+as vehicle type and date.
+
+## Business Questions
+
+The report can be used to investigate questions such as:
+
+1.  How does booking activity change over the selected dates?
+2.  What is the distribution of booking statuses?
+3.  How do booking values compare across vehicle types?
+4.  How does ride distance vary by vehicle category?
+5.  Which payment methods are associated with higher booking value?
+6.  What cancellation patterns are recorded for customers and drivers?
+7.  What customer and driver rating patterns are visible?
+8.  Do rating or booking-value patterns differ by vehicle category?
 
 ## Key Performance Indicators
 
-The project includes measures such as:
+Potential indicators for reviewing the report include:
 
-- Total Banks
-- Total Transaction Volume
-- Total Transaction Value
-- Average Transaction Value
-- Transaction Volume Growth %
-- Transaction Value Growth %
-- Bank Market Share %
-- Total ATM
-- Total On-site ATM
-- Total Off-site ATM
-- Total PoS Terminals
-- Total Micro ATMs
-- Total Bharat QR Codes
-- Total UPI QR Codes
-- UPI QR Growth %
-- Total Credit Cards
-- Total Debit Cards
-- Credit Card Transaction Volume
-- Debit Card Transaction Volume
-- Credit Card Transaction Value
-- Debit Card Transaction Value
-- Total Card Transaction Volume
-- Total Card Transaction Value
+-   Booking count
+-   Total booking value
+-   Total ride distance
+-   Booking-status distribution
+-   Customer cancellation count or percentage
+-   Driver cancellation count or percentage
+-   Customer rating
+-   Driver rating
 
-## SQL Analysis Areas
-
-The MySQL analysis can use:
-
-- `SELECT`, `WHERE`, and `ORDER BY`
-- `GROUP BY` and `HAVING`
-- Aggregate functions
-- `CASE` statements
-- `JOIN` operations
-- Subqueries and Common Table Expressions (CTEs)
-- Window functions
-- Date and time functions
-- Views and indexing
-
-## Expected Business Insights
-
-The analysis is designed to examine:
-
-- Overall banking transaction performance.
-- Monthly transaction volume and value trends.
-- Banks and bank groups with higher transaction activity.
-- ATM and PoS infrastructure distribution.
-- UPI QR code distribution and changes over time.
-- Differences in credit and debit card distribution.
-- Credit and debit card transaction trends.
-- Transaction-channel contributions.
-- Banks with higher card transaction values.
-
-Recommendations should be made only when supported by the actual dataset and analytical findings.
-
-## Project Deliverables
-
-- Original monthly RBI datasets
-- Consolidated banking dataset
-- MySQL database and table scripts
-- Data cleaning and validation work
-- SQL business analysis queries
-- Power BI data model
-- DAX measures and calculations
-- Power BI report file (`.pbix`)
-- Three interactive dashboard pages
-- Business insights and recommendations
-- Project documentation
-
-## Project Limitations
-
-- The analysis covers January to October 2026.
-- Results depend on the availability and consistency of published RBI datasets.
-- Some bank-level records or data fields may be missing or unavailable.
-- Reporting definitions and data availability may vary by month.
-- Transaction values use the units specified by the RBI source.
-- Historical trends do not necessarily represent future banking performance.
-- The project does not include individual customer-level information or real-time transaction monitoring.
+The aggregation and denominator used for each measure should be checked
+in the Power BI model. For example, an average rating should exclude
+invalid or missing rating values, and cancellation percentages should
+use a clearly defined eligible-booking denominator.
 
 ## Repository Structure
 
-A suggested structure for organizing the project files:
+A suggested GitHub repository layout:
 
-```text
-indian-banking-digital-payment-analysis/
+``` text
+ola-ride-analytics/
+├── README.md
 ├── data/
-│   ├── raw/
-│   └── processed/
-├── sql/
-│   ├── database_setup.sql
-│   └── business_analysis_queries.sql
+│   ├── ola_dataset_cleaned.csv
+│   └── ola_dataset_cleaned.xlsx
 ├── powerbi/
-│   └── indian_banking_analysis.pbix
-├── screenshots/
-│   ├── banking_performance.png
-│   ├── digital_payment_infrastructure.png
-│   └── card_transaction_analysis.png
-├── documentation/
-│   └── project_documentation.pdf
-└── README.md
+│   └── OLA_Ride_Analytics.pbix
+└── docs/
+    └── project-documentation.docx
 ```
 
-*This is a suggested layout. Add only the folders and files that are included in the repository.*
+Place the files in the corresponding folders when uploading the project.
+Update filenames in this README if your local filenames differ. Avoid
+committing confidential, personally identifiable, or licensed data
+unless you have permission to share it.
 
-## Final Outcome
+## How to Use the Project
 
-This project demonstrates how published banking and payment-system datasets can be transformed into meaningful business insights using MySQL, SQL, Power Query, DAX, and Microsoft Power BI.
+1.  Clone or download this repository.
+2.  Open `ola_dataset_cleaned.csv` or `ola_dataset_cleaned.xlsx` in
+    Power BI Desktop.
+3.  In Power BI, select **Get Data** and choose the relevant file
+    format.
+4.  Load the cleaned dataset and verify the column data types.
+5.  Open the `.pbix` report from the `powerbi/` folder, if included.
+6.  Use the report's date filters and page navigation to explore the
+    five dashboard sections.
+7.  Validate measures and visual totals against the loaded dataset
+    before presenting findings.
 
-It provides practical experience in database development, data cleaning, data transformation, business analysis, data modelling, KPI development, dashboard design, and business intelligence.
+## Insights & Recommendations
 
----
+The dashboard provides a basis for investigating booking trends,
+vehicle-category comparisons, booking value, cancellations, and ratings.
+Final insights should be written only after checking the actual visual
+values and filter context.
 
-## Author
+Possible areas for further investigation include:
 
-**Jeya Sree C**  
-Student Code: **AF05360787**  
-Training Organization: **Anudip Foundation**  
-Course: **ANP-D8286 Data and Business Analyst with AI**
+-   Monitor changes in booking activity over time.
+-   Compare vehicle categories before making fleet or service decisions.
+-   Investigate cancellation patterns and their recorded reasons.
+-   Review payment-method trends.
+-   Monitor customer and driver ratings to identify service-quality
+    opportunities.
 
+These are investigation areas, not confirmed findings or causal
+conclusions.
+
+## Limitations
+
+-   The dataset supplied for this project covers July 2024 only.
+-   The report is based on the fields available in the supplied dataset.
+-   Missing values are retained and may affect measures if they are not
+    handled appropriately.
+-   The exact business definitions of some operational fields should be
+    confirmed with the original data provider.
+-   The report should not be described as real-time monitoring unless
+    its data-refresh configuration confirms that capability.
+-   Findings from one month should not automatically be generalized to
+    other periods.
+
+## Future Enhancements
+
+-   Add data from additional months to support time-series comparisons.
+-   Define and document consistent DAX measures for bookings, revenue,
+    cancellations, and ratings.
+-   Add drill-through pages for vehicle and booking-status
+    investigation.
+-   Add data-quality checks and a documented refresh process.
+-   Compare monthly performance after validating that definitions and
+    source coverage are consistent.
+
+## Author Details
+
+  -----------------------------------------------------------------------
+  Field                               Details
+  ----------------------------------- -----------------------------------
+  **Student Code**                    AF05360828
+
+  **Student Name**                    Jeya Shri P
+
+  **Training Organization**           Anudip Foundation
+
+  **Course**                          ANP-D8286 Data and Business Analyst
+                                      with AI
+
+  **Project Name**                    OLA Ride Analytics -- Booking,
+                                      Revenue & Customer Experience
+                                      Analysis
+  -----------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+## Acknowledgement
+
+This project was completed as part of the **ANP-D8286 Data and Business
+Analyst with AI** course at **Anudip Foundation**.
