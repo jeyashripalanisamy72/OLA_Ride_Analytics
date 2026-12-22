@@ -188,7 +188,7 @@ use a clearly defined eligible-booking denominator.
 
 ## Repository Structure
 
-A suggested GitHub repository layout:
+
 
 ``` text
 ola-ride-analytics/
@@ -202,10 +202,25 @@ ola-ride-analytics/
     └── project-documentation.docx
 ```
 
-Place the files in the corresponding folders when uploading the project.
-Update filenames in this README if your local filenames differ. Avoid
-committing confidential, personally identifiable, or licensed data
-unless you have permission to share it.
+## Dashboard Screenshots
+## Overall
+<img width="761" height="428" alt="overall" src="https://github.com/user-attachments/assets/779449b6-22f4-47c5-bc25-d5f2ab3cc317" />
+
+## Vehicle Type
+<img width="753" height="472" alt="vehicle_type" src="https://github.com/user-attachments/assets/1e661c44-ca3e-4071-a7fb-c502f5aa6938" />
+
+## Revenue
+<img width="763" height="479" alt="Revenue" src="https://github.com/user-attachments/assets/2b6dd584-bd06-43a5-b55f-2599479f1f66" />
+
+## Rating
+<img width="756" height="460" alt="Rating" src="https://github.com/user-attachments/assets/49054478-b177-4c46-9596-51a63bbd5b0f" />
+
+## Cancellation
+<img width="760" height="429" alt="cancellation" src="https://github.com/user-attachments/assets/b0183140-1669-48e8-8105-c8e55ea1da42" />
+
+
+
+
 
 ## How to Use the Project
 
@@ -278,14 +293,8 @@ conclusions.
   **Course**                          ANP-D8286 Data and Business Analyst
                                       with AI
 
-  **Project Name**                    OLA Ride Analytics -- Booking,
-                                      Revenue & Customer Experience
-                                      Analysis
+  
   -----------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-## Acknowledgement
-
-This project was completed as part of the **ANP-D8286 Data and Business
-Analyst with AI** course at **Anudip Foundation**.
